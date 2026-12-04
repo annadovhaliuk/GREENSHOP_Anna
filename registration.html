@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+
+    <style>
+        input {
+            box-sizing: border-box;
+            width: 300px;
+            height: 40px;
+            border-radius: 5px;
+            border: 1px solid #EAEAEA;
+        }
+
+        input[type=submit] {
+            height: 45px;
+            border: none;
+            background-color: #46A358;
+            color: #fff;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button {
+            width: 300px;
+            height: 40px;
+            border-radius: 5px;
+            border: 1px solid #EAEAEA;
+            background-color: transparent;
+            cursor: pointer;
+        }
+
+        .close-button {
+            width: 40px;
+            height: 40px;
+            border:none;
+            background-color: transparent;
+        }
+
+        .password-input {
+            position: relative;
+            width: 100%;
+            max-width: 300px;
+        }
+
+        .password-input input {
+            box-sizing: border-box;
+            width: 100%;
+            padding-right: 44px;
+        }
+
+       .password-input button {
+            position: absolute;
+            right: 0px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 40px;
+            height: 40px;
+            padding: 0;
+            border: 0;
+            background: transparent;
+            cursor: pointer;
+        }
+
+        .disabled {
+            color: #46A358;
+            pointer-events: none;
+        }
+
+    </style>
+</head>
+
+<body>
+    <form action="/submit" method="post">
+        
+        <a class="active" href="login.html">Login</a> 
+        <a class="disabled" href="registration.html">Register</a>
+
+        <button type="button" class="close-button" aria-label="Close button">
+            <img src="Icons/close icon.svg" alt="Close button" width="18" />
+        </button>
+
+        <p>Enter your email and password to register.</p>
+
+            <div>
+                <input type="text" name="username" aria-label="Username" placeholder="Username" required />
+            </div>
+
+            <div>
+                <input type="email" name="email" aria-label="Email" placeholder="Email" required />
+            </div> 
+
+            <div class="password-input">
+                <input type="password" name="password" aria-label="Password" placeholder="Password" required />
+                <button type="button" aria-label="Show Password">
+                    <img src="/Icons/hide.svg" alt="Hide Password" width="20" />
+                </button>
+            </div>
+
+            <div> 
+                <input type="password" name="confirm_password" aria-label="Confirm Password" placeholder="Confirm Password" required />
+            </div>
+
+            <input type="submit" value="Register" />
+
+            <p>Or register with</p>
+
+            <div>
+                <button type="button">
+                <img src="/icons/google.svg" width="20" alt="Google logo"/>Continue with Google
+                </button>
+            </div>
+
+            <div>
+                <button type="button">
+                <img src="/icons/facebook.svg" width="20" alt="Facebook logo"/>Continue with Facebook
+                </button>
+            </div>
+    </form>
+
+</body>
+</html>
