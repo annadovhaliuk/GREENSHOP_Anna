@@ -1,0 +1,89 @@
+.container {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background-color: #ffffff;
+}
+
+.auth-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.auth-links a + a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.auth-links a + a::before {
+  content: "";
+  width: 1px;
+  height: 14px;
+  background-color: #3d3d3d;
+}
+
+input {
+  box-sizing: border-box;
+  width: 300px;
+  height: 40px;
+  border-radius: 5px;
+  border: 1px solid #eaeaea;
+}
+
+input[type="submit"] {
+  height: 45px;
+  border: none;
+  background-color: #46a358;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button {
+  width: 300px;
+  height: 40px;
+  border-radius: 5px;
+  border: 1px solid #eaeaea;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.close-button {
+  width: 40px;
+  height: 40px;
+  border: none;
+  background-color: transparent;
+}
+
+.password-input {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+}
+
+.password-input input {
+  box-sizing: border-box;
+  width: 100%;
+  padding-right: 44px;
+}
+
+.password-input button {
+  position: absolute;
+  right: 0px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.disabled {
+  color: #46a358;
+  pointer-events: none;
+}
